@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        -webkit-font-smoothing: antialiased;
+        -moz-osx-font-smoothing: grayscale;
+    }
+
+    /* Custom scrollbar */
+    ::-webkit-scrollbar {
+        width: 6px;
+        height: 6px;
+    }
+    ::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+        background: #d1d5db;
+        border-radius: 3px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+        background: #9ca3af;
+    }
+}
+
+@layer components {
+    /* Focus ring styles */
+    .focus-ring {
+        @apply focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2;
+    }
+
+    /* Tailwind pagination override */
+    .pagination nav {
+        @apply flex items-center justify-between;
+    }
+    .pagination nav span {
+        @apply isolate inline-flex -space-x-px rounded-md shadow-sm;
+    }
+    .pagination nav span a,
+    .pagination nav span span {
+        @apply relative inline-flex items-center px-4 py-2 text-sm font-semibold ring-1 ring-inset ring-gray-300 focus:z-20 focus:outline-offset-0;
+    }
+    .pagination nav span a {
+        @apply text-gray-900 hover:bg-gray-50;
+    }
+    .pagination nav span span.bg-blue-500,
+    .pagination nav span span[aria-current="page"] span {
+        @apply z-10 bg-indigo-600 text-white ring-indigo-600;
+    }
+}
