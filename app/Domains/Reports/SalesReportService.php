@@ -1,7 +1,7 @@
 <?php
 namespace App\Domains\Reports;
 
-use App\Domains\POS\Models\Order;
+use App\Models\Order;
 use Illuminate\Support\Facades\DB;
 
 class SalesReportService

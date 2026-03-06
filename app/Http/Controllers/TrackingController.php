@@ -2,7 +2,7 @@
 namespace App\Http\Controllers;
 
 use Illuminate\Http\Request;
-use App\Domains\POS\Models\Order;
+use App\Models\Order;
 
 class TrackingController extends Controller
 {

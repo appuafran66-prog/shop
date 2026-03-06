@@ -3,7 +3,7 @@ namespace App\Http\Livewire;
 
 use Livewire\Component;
 use Livewire\WithPagination;
-use App\Domains\Product\Models\ProductVariant;
+use App\Models\ProductVariant;
 use App\Domains\POS\Services\CartService;
 use App\Domains\POS\Services\CheckoutService;
 

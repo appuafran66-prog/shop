@@ -1,7 +1,7 @@
 <?php
 namespace App\Domains\Shipping\Services;
 
-use App\Domains\POS\Models\Order;
+use App\Models\Order;
 use Illuminate\Support\Str;
 
 class DummyCourierService implements ShippingServiceInterface
@@ -35,7 +35,7 @@ class DummyCourierService implements ShippingServiceInterface
             return false;
         }
 
-        $shipment = \App\Domains\Shipping\Models\Shipment::where('tracking_number', $payload['tracking_number'])->first();
+        $shipment = \App\Models\Shipment::where('tracking_number', $payload['tracking_number'])->first();
         if (!$shipment) {
             return false;
         }

@@ -1,8 +1,8 @@
 <?php
 namespace App\Domains\POS\Services;
 
-use App\Domains\POS\Models\Payment;
-use App\Domains\POS\Models\Order;
+use App\Models\Payment;
+use App\Models\Order;
 
 class PaymentService
 {

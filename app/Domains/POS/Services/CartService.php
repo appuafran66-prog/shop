@@ -1,7 +1,7 @@
 <?php
 namespace App\Domains\POS\Services;
 
-use App\Domains\Product\Models\ProductVariant;
+use App\Models\ProductVariant;
 
 class CartService
 {

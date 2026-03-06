@@ -1,7 +1,7 @@
 <?php
 namespace App\Domains\Shipping\Services;
 
-use App\Domains\POS\Models\Order;
+use App\Models\Order;
 
 interface ShippingServiceInterface
 {

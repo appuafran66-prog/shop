@@ -1,8 +1,8 @@
 <?php
 namespace App\Domains\Product\Services;
 
-use App\Domains\Product\Models\ProductVariant;
-use App\Domains\Product\Models\InventoryLog;
+use App\Models\ProductVariant;
+use App\Models\InventoryLog;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Log;
 

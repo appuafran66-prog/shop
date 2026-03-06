@@ -2,7 +2,7 @@
 namespace App\Http\Livewire;
 
 use Livewire\Component;
-use App\Domains\POS\Models\Order as PosOrder;
+use App\Models\Order as PosOrder;
 use App\Domains\POS\Services\OrderService;
 
 class OrderStatusUpdater extends Component

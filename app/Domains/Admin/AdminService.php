@@ -1,9 +1,9 @@
 <?php
 namespace App\Domains\Admin;
 
-use App\Domains\POS\Models\Order;
-use App\Domains\POS\Models\OrderItem;
-use App\Domains\Vendor\Models\VendorEarning;
+use App\Models\Order;
+use App\Models\OrderItem;
+use App\Models\VendorEarning;
 use Illuminate\Support\Facades\DB;
 
 class AdminService
@@ -26,7 +26,7 @@ class AdminService
             ->limit($limit)
             ->get()
             ->map(function ($row) {
-                $variant = \App\Domains\Product\Models\ProductVariant::with('product')->find($row->product_variant_id);
+                $variant = \App\Models\ProductVariant::with('product')->find($row->product_variant_id);
                 return [
                     'variant' => $variant,
                     'qty_sold' => $row->qty_sold,
@@ -43,7 +43,7 @@ class AdminService
             ->limit($limit)
             ->get()
             ->map(function ($r) {
-                $vendor = \App\Domains\Vendor\Models\Vendor::with('user')->find($r->vendor_id);
+                $vendor = \App\Models\Vendor::with('user')->find($r->vendor_id);
                 return ['vendor' => $vendor, 'total_commission' => $r->total_commission, 'orders_count' => $r->orders_count];
             });
     }

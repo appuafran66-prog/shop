@@ -1,7 +1,7 @@
 <?php
 namespace App\Domains\Customer\Services;
 
-use App\Domains\Customer\Models\Customer;
+use App\Models\Customer;
 
 class CustomerService
 {

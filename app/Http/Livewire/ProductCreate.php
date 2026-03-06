@@ -3,7 +3,7 @@ namespace App\Http\Livewire;
 
 use Livewire\Component;
 use App\Domains\Product\Services\ProductService;
-use App\Domains\Product\Models\Category;
+use App\Models\Category;
 use Illuminate\Support\Str;
 
 class ProductCreate extends Component
@@ -48,7 +48,7 @@ class ProductCreate extends Component
             'base_price' => $this->base_price,
             'category_id' => $this->category_id,
             'variants' => $this->variants,
-            'created_by' => auth()->id(),
+            'created_by' => auth()->user()->id ?? null,
         ]);
 
         session()->flash('success', 'Product created');

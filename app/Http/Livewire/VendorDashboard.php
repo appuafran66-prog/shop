@@ -10,7 +10,7 @@ class VendorDashboard extends Component
 
     public function mount()
     {
-        $vendor = Vendor::where('user_id', auth()->id())->firstOrFail();
+        $vendor = Vendor::where('user_id', auth()->user()->id)->firstOrFail();
         $this->vendorId = $vendor->id;
     }
 

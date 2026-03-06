@@ -1,8 +1,8 @@
 <?php
 namespace App\Domains\POS\Services;
 
-use App\Domains\POS\Models\Order;
-use App\Domains\POS\Models\OrderStatusLog;
+use App\Models\Order;
+use App\Models\OrderStatusLog;
 use App\Enums\OrderStatus;
 use Illuminate\Support\Facades\Auth;
 use App\Services\ActivityLogger;

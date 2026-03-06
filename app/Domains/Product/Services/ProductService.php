@@ -1,8 +1,8 @@
 <?php
 namespace App\Domains\Product\Services;
 
-use App\Domains\Product\Models\Product;
-use App\Domains\Product\Models\ProductVariant;
+use App\Models\Product;
+use App\Models\ProductVariant;
 use Illuminate\Support\Str;
 use Illuminate\Support\Facades\DB;
 

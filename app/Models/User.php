@@ -10,8 +10,8 @@ use Illuminate\Database\Eloquent\Relations\HasOne;
 use Illuminate\Database\Eloquent\Relations\HasMany;
 use Spatie\Permission\Traits\HasRoles;
 
-use App\Domains\Vendor\Models\Vendor;
-use App\Domains\POS\Models\Order as PosOrder;
+use App\Models\Vendor;
+use App\Models\Order as PosOrder;
 
 class User extends Authenticatable
 {

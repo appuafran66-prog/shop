@@ -1,12 +1,12 @@
 <?php
 namespace App\Domains\POS\Services;
 
-use App\Domains\POS\Models\Order;
-use App\Domains\POS\Models\OrderItem;
-use App\Domains\Product\Models\ProductVariant;
+use App\Models\Order;
+use App\Models\OrderItem;
+use App\Models\ProductVariant;
 use App\Domains\Product\Services\InventoryService;
-use App\Domains\Vendor\Models\Vendor;
-use App\Domains\Vendor\Models\VendorEarning;
+use App\Models\Vendor;
+use App\Models\VendorEarning;
 use Illuminate\Support\Str;
 use Illuminate\Support\Facades\DB;
 use Illuminate\Support\Facades\Event;
